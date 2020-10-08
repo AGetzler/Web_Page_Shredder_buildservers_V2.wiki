@@ -10,7 +10,35 @@ http://128.52.173.189:81/
 
 ![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/Formatted%20source%20page%20fragment.PNG)
 
-## the source  html fragments of interest:
+## The source  html fragments of interest:
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/html%20segment%20for%20one%20server.PNG)
+(The relevant text fragments are circled in red.)
+
+## Designer:
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/Designer.PNG)
+
+There's not much here.  There's an invisible Label for debugging response content, a summary label, and a Canvas for the bar graph.  A Clock takes samples every second from a Web component.
+
+## Source code
+[https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/Web_Page_Shredder_buildservers_V2.aia](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/Web_Page_Shredder_buildservers_V2.aia)
+
+## Blocks Overview
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/blocks.png)
+
+## Control flow
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/when%20Screen1%20Initialize.png)
+
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/when%20Clock1%20Timer.png)
+
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/refresh.png)
+
+Both at startup and every second, we call the refresh procedure.
+
+
+
+
+
+
 
 
 
