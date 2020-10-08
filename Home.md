@@ -5,3 +5,9 @@ Want to watch MIT's build servers to see how close to capacity they have come? R
 ## Sample Run:
 ![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/Capture.PNG)
 
+## Input page:
+http://128.52.173.189:81/
+
+
+
+
