@@ -72,6 +72,7 @@ This procedure would be run repeatedly over the web text, to produce parallel li
 This accepts
 * a list of statuses of servers (UP/DOWN)
 * the limits of those servers
+
 It returns a list of limits of the servers in UP status.
 
 Currently, all the MIT build servers are in the UP status.  When I coded this, some of theme were DOWN.  That affects how to calculate availability, so I had to use this procedure to calculate the total maximum capacity only of servers that were up.  The result is a list of maximum capacities of the servers that are up, ready to pass to the SUM procedure.
