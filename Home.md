@@ -12,6 +12,7 @@ http://128.52.173.189:81/
 
 ## The source  html fragments of interest:
 ![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/html%20segment%20for%20one%20server.PNG)
+
 (The relevant text fragments are circled in red.)
 
 ## Designer:
@@ -33,6 +34,14 @@ There's not much here.  There's an invisible Label for debugging response conten
 ![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/refresh.png)
 
 Both at startup and every second, we call the refresh procedure.
+
+## When Web1 GotText
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/when%20Web1%20GotText.png)
+Every time the web page view arrives, we extract a bunch of global vertical slices, one per column, with each statistic of each server.  
+We get a summary of the statistics and show it in a Label.
+Then we graph the server utilizations.
+
+
 
 
 
