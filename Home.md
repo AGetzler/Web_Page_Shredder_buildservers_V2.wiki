@@ -41,6 +41,37 @@ Every time the web page view arrives, we extract a bunch of global vertical slic
 We get a summary of the statistics and show it in a Label.
 Then we graph the server utilizations.
 
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/overview%20of%20global%20variables.PNG)
+
+## extract_stats
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/extract_stats.png)
+
+## The shred procedure
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/shred.png)
+
+## The one line summary of all stats
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/summary.png)
+
+## A general purpose list sum procedure
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/sum.png)
+
+## A custom percentage procedure, taking a given numerator over the sum of a given list.
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/pct.png)
+
+The result is in the range 0-100.
+
+## Background color setting based on percentage:
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/BGcolor.png)
+
+## General purpose bar graph drawing procedure:
+![](https://github.com/AGetzler/Web_Page_Shredder_buildservers_V2/blob/main/draw_bar_graph.png)
+
+
+
+
+
+
+
 
 
 
